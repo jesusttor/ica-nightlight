@@ -10,13 +10,11 @@ void setLed(int brightness) {
 // Moves the LED toward the target brightness.
 void fadeTowards(int target) {
   if (ledBrightness < target) {
-    setLed(min(ledBrightness + FadeStep, target));
+    setLed(min(ledBrightness + FADE_STEP, target));
   } 
   else if (ledBrightness > target) {
-    setLed(max(ledBrightness - FadeStep, target));
+    setLed(max(ledBrightness - FADE_STEP, target));
   }
-  // TODO Task 2 (Developer B): fade in small steps instead of jumping.
-  setLed(target);
 }
 
 // TODO Task 7 (Developer C): add blinkLed() below this line.
